@@ -1,0 +1,225 @@
+en el codigo:
+Flujo del Juego
+Inicio: El usuario interactúa con MenuPrincipal para registrar jugadores o iniciar partidas.
+
+Configuración: Se seleccionan dos jugadores diferentes para Blanco y Negro.
+
+Jugabilidad:
+
+Consola muestra el tablero y solicita jugadas
+
+Juego procesa las jugadas y alterna turnos
+
+Los detectores verifican victorias después de cada jugada
+
+Finalización: Al detectar ganador, se actualizan estadísticas y se muestran resultados.
+
+Reglas Clave Implementadas
+Letra "O": Se forma con orientaciones C + D
+
+Letra "X": Se forma con orientaciones D + C
+
+Victorias: 3 letras del mismo tipo alineadas (horizontal, vertical o diagonal)
+
+Conflictos: Si ambas letras se forman simultáneamente, gana el jugador que realizó la jugada
+
+Comandos Especiales: B/N (títulos), T (empate), H (ayuda), X (rendición)
+
+
+Reglas y movimientos de Medio Tatetí
+
+---
+1) Objetivo del juego
+
+ Juego para 2 personas que alternan turnos.
+ Un jugador controla las piezas Blancas (B / ○) y su objetivo es formar 3 letras “O” alineadas (horizontal, vertical o diagonal).
+ El otro jugador controla las piezas Negras (N / ●) y su objetivo es formar 3 letras “X” alineadas.
+ Comienza el jugador Blanco.
+
+> Importante: el color de las piezas no afecta la pertenencia de una letra:
+una letra “O” o “X” se forma según la orientación y combinaciones permitidas entre las dos celdas que la componen —no importa si esas dos piezas son blancas o negras.
+
+---
+2) Tablero y coordenadas
+ Tablero de 3 filas × 6 columnas.
+   Filas: A, B, C (arriba → abajo).
+   Columnas: 1 a 6 (izquierda → derecha).
+  Ejemplo de celda: A4 (fila A, columna 4).
+---
+3) Estado de una pieza (qué guarda cada celda)
+Cada celda puede estar vacía o contener una pieza con:
+ Color: B = Blanco (○) o N = Negro (●).
+ Orientación: C o D.
+En el programa la representación de una pieza es un String de 2 caracteres, por ejemplo:
+
+ "BC" = Blanco con orientación C.
+ "ND" = Negro con orientación D.
+
+---
+4) Interpretación de las orientaciones (C / D)
+ C y D representan las dos “mitades” o posiciones que, combinadas con otra celda adyacente, forman una letra.
+ En la consola y en la lógica:
+   Una letra “O” válida está compuesta por una celda con orientación C y, a su derecha, una celda con orientación D (orden: C luego D).
+   Una letra “X” válida está compuesta por una celda con orientación D y, a su derecha, una celda con orientación C (orden: D luego C).
+ Las orientaciones también se usan verticalmente y en diagonales:
+ la pareja C+D o D+C puede aparecer como (fila,col) y (fila,col+1) (horizontal), (fila,col) y (fila+1,col) (vertical), o (fila,col) + (fila+1,col±1) (diagonales).
+
+---
+5) Cómo se forma una letra “O” (regla completa)
+ Orden de celdas: 
+primero la celda con orientación C y a su derecha la celda con orientación D
+(en sentido lógico del par, pero la orientación relativa se aplica también vertical/diagonal).
+ Combinaciones de color válidas (no importa qué jugador colocó las piezas):
+
+  1. B C + N D
+  2. N C + B D
+  3. N C + N D
+  4. B C + B D
+ Resumen: la pareja de orientaciones debe ser C + D (en la posición relativa correcta) y los colores pueden ser cualquiera de las cuatro combinaciones listadas.
+
+---
+6) Cómo se forma una letra “X” (regla completa)
+ Orden de celdas: primero la celda con orientación D y a su derecha la celda con orientación C.
+ Combinaciones de color válidas (no importa el dueño):
+
+  1. B D + N C
+  2. N D + B C
+  3. N D + N C
+  4. B D + B C
+ Resumen: la pareja de orientaciones debe ser D + C (posición relativa correcta).
+ Los colores pueden ser cualquiera de las combinaciones válidas.
+
+---
+7) Tipos de alineaciones ganadoras (qué significa “3 letras alineadas”)
+
+Un ganador es el jugador que consigue 3 letras de su tipo (tres “O” o tres “X”) consecutivas y alineadas en una de estas formas:
+ a) Horizontal
+
+ En cada fila (A, B, C) las letras ocupan pares de columnas consecutivas: (1-2), (3-4), (5-6).
+  Ejemplo en fila A para “X”:
+
+   A1D + A2C = letra X #1
+   A3D + A4C = letra X #2
+   A5D + A6C = letra X #3
+
+ b) Vertical
+
+ Hay 3 letras una debajo de otra sobre dos columnas contiguas:
+
+   Columnas (1 y 2): A1/A2, B1/B2, C1/C2 forman tres letras verticales.
+   Columnas (2 y 3), (3 y 4), (4 y 5), (5 y 6) — todas las combinaciones adyacentes de columnas válidas.
+
+c) Diagonal
+
+ Varias diagonales predefinidas (ejemplos relevantes que usa el programa):
+
+   A1-A2, B3-B4, C5-C6  (patrón diagonal)
+   A1-A2, B2-B3, C3-C4
+   A2-A3, B3-B4, C4-C5
+   A5-A6, B3-B4, C1-C2
+   A5-A6, B4-B5, C3-C4
+   A4-A5, B3-B4, C2-C3
+ (En todas estas el “par” en cada fila debe formar la letra correcta —O o X— según orientaciones.)
+
+> En todos los casos las tres letras deben ser consecutivas y formar la línea indicada —no vale tener tres letras sueltas sin esa alineación concreta.
+
+---
+8) Movimientos válidos del jugador en su turno
+En su turno un jugador puede una y sólo una de estas acciones (no se puede pasar):
+
+1. Colocar una pieza de su color en una celda libre, indicando:
+
+    Fila (A/B/C), Columna (1–6), Orientación (C o D).
+    Ejemplos de entrada: A3C, B2D.
+    Efecto: la celda debe estar vacía; se coloca la pieza con color del jugador y orientación elegida.
+
+2. Invertir una pieza propia (cambiar su orientación) indicando:
+
+    FilaColumnaI (acción I = inverter).
+    Sólo se puede invertir si la pieza en esa celda pertenece al jugador que está jugando (es decir, color coincide con el turno).
+    Efecto: C → D o D → C.
+    Ejemplo: si la celda A2 contiene ND y es turno de N, A2I la convertirá a NC.
+
+3. Comandos especiales (no cambian la jugada):
+
+    X → Rendirse (pierde la partida inmediatamente).
+    B → Mostrar títulos (filas/columnas) en el tablero.
+    N → Ocultar títulos.
+    T → Proponer empate; pide confirmación (S/N) y si se confirma termina en empate.
+    H → Pedir ayuda: el programa debe indicar una jugada que, si el jugador la hace, le daría la victoria (si existe una). Si hay varias, puede devolver solo una.
+    HELP → Muestra la ayuda/listado de comandos (interfaz).
+    Notas: algunas funciones de depuración (ON/OFF/STATUS) pueden estar comentadas.
+
+---
+9) Validaciones de jugada
+
+ Colocar: la celda debe existir (A–C, 1–6) y estar vacía. La orientación debe ser C o D.
+ Invertir: la celda debe contener una pieza y esa pieza debe pertenecer al jugador que intenta invertirla.
+ Entradas insensibles a mayúsculas/minúsculas.
+ Si la jugada es inválida, se pide reingresar (no se pierde el turno).
+
+---
+10) Cuándo se verifica el ganador
+
+ Inmediatamente después de aplicar la jugada (colocar o invertir), el sistema busca si hay ganador.
+ Ganador = haber formado 3 letras del mismo tipo (O o X) y que estén alineadas (ver sección 7).
+ Si hay ganador, la partida termina y se destacan las 6 celdas que forman las 3 letras (cada letra usa 2 celdas → 3×2 = 6 celdas).
+
+---
+ 11) Regla especial en caso de simultaneidad (conflicto)
+
+ Puede ocurrir que una sola jugada provoque que se formen simultáneamente 3 letras O y 3 letras X (ambas alineaciones completas aparecen tras la jugada).
+ Regla decisiva: cuando esto ocurre, gana el jugador que realizó la jugada (es decir, quien acaba de jugar).
+
+   En la implementación esto se evalúa teniendo en cuenta que el valor turnoActual ya fue cambiado después de aplicar la jugada; por eso al decidir se toma como ganador al anterior al turno actual.
+ Ejemplo práctico (del ejemplo 3 que mostraste): si era turno del Negro y su jugada provoca simultáneamente la formación de 3 O y 3 X, gana el Negro.
+
+---
+ 12) Cómo el programa representa y muestra la victoria
+
+ Cuando se detecta ganador, la consola “resalta” las celdas que forman la línea ganadora mostrando en lugar de la pieza OO o XX (dos caracteres por celda) para que se vea claramente la alineación.
+ También se imprime un bloque de información con las 6 celdas ganadoras y su contenido (ej. [A4] = BC).
+
+---
+13) Entrada en la interfaz / formato de texto
+
+ Jugada: siempre 3 caracteres para acciones de tablero: FilaColumnaAccion (ej A1C, B3I).
+ Comandos sueltos: X, B, N, T, H, HELP.
+ Al usar la opción de continuar partida se permite introducir una secuencia en una sola línea: A1C B3D C2I (se aplican en ese orden y se muestra el tablero tras cada una).
+
+---
+ 14) Registro de jugadores, partidas y ranking (opciones a–d)
+
+ Registrar jugador (a): pedir nombre (único) y edad. Se almacena en lista.
+ Comienzo de partida (b):
+
+   Mostrar lista de jugadores ordenada alfabéticamente y numerada.
+   Elegir dos jugadores distintos: el primero será Blanco, el segundo Negro.
+   Jugar normalmente con el protocolo arriba descrito; el programa actualiza estadísticas (victorias/derrotas/empates) al terminar la partida.
+ Continuación de partida (c):
+
+   Igual que (b) pero se ingresa primero una secuencia de jugadas que se aplican (se asumen válidas), mostrando el tablero después de cada una; luego se continúa interactivamente.
+ Mostrar ranking e invictos (d):
+
+   Ranking: lista ordenada por cantidad de partidas ganadas (descendente). Si empate en victorias, ordenar por nombre.
+   Invictos: jugadores con 0 derrotas (nunca perdieron), listados alfabéticamente.
+
+---
+15) Ejemplos cortos (resumen de comportamiento)
+
+ Colocar A4C (Blanco) y luego A5D (Negro) puede formar una O en A4-A5 si las orientaciones son C y D respectivamente.
+ Si se forman 3 O en posiciones A4-A5, B3-B4, C2-C3 alineadas verticalmente/diagonal/horizontal según los patrones, gana Blanco.
+ Si una jugada de un jugador genera al mismo tiempo 3 O y 3 X, gana el jugador que hizo la jugada.
+
+---
+Resumen rápido
+
+ Tablero 3×6, filas A–C, columnas 1–6.
+ Blanco coloca B C o B D; Negro N C o N D.
+ Una O = par C + D (en la posición relativa correcta).
+ Una X = par D + C (en la posición relativa correcta).
+ Gana quien consigue 3 letras de su tipo alineadas (en las combinaciones horizontales, verticales o diagonales permitidas).
+ En tu turno puedes colocar (ej. A1C) o invertir una de tus piezas (A2I). Comandos: X, T, B, N, H.
+ Después de cada jugada se verifica el ganador; si se forman O y X al mismo tiempo, gana quien jugó esa vez.
+
+//autor: Natalia Peña

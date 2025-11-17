@@ -1,0 +1,2135 @@
+ejemplo 1:
+En este tablero es el turno del jugador B (que debe formar “O”, sin importar los colores que la integren)
+se forman 3 letras “O”
+letra “O” que se forma primero:
+se forma con la celda: A4C y A5D.
+primer movimiento: A4C
+segundo movimiento: A5D
+letra “O” que se forma despues:
+se forma con la celda:B3C y B4D.
+tercer movimiento:B3C
+cuarto movimiento:B4D
+letra “O” que se forma por ultimo:
+quinto movimiento:C2D
+sexto movimiento:C3D
+septimo movimiento:C2I
+una vez formadas las 3 letras “O”, es que se gana y se destacan las celdas que forman esas 3 letras.
+Luego de realizar su jugada, se debe verificar si hay ganador. Para ganar debe haber 3 letras “O” o 3 letras “X”
+alineadas, SIN IMPORTAR el color de los elementos que la integran, gana el jugador de la letra correspondiente.
+celdas:
+A1:
+A2:
+A3:
+A4: B C
+A5: N D
+A6:
+B1:
+B2:
+B3: B C
+B4: N D
+B5:
+B6:
+C1:
+C2: B D
+C3: N D
+C4:
+C5:
+C6:
+
+si indica C2I, gana:
+A1:
+A2:
+A3:
+A4: B C
+A5: N D
+A6:
+B1:
+B2:
+B3: B C
+B4: N D
+B5:
+B6:
+C1:
+C2: B C
+C3: N D
+C4:
+C5:
+C6:
+y se destaca la línea:
+A1:
+A2:
+A3:
+A4: OO
+A5: OO
+A6:
+B1:
+B2:
+B3: OO
+B4: OO
+B5:
+B6:
+C1:
+C2: OO
+C3: OO
+C4:
+C5:
+C6:
+En este tablero es el turno del jugador B (que debe formar “O”, sin importar los colores que la integren)
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|● |  |
+A |  |  |  |○ | ●|  |
+  |  |  |  | ○|● |  |
+  +--+--+--+--+--+--+
+  |  |  | ○|● |  |  |
+B |  |  |○ | ●|  |  |
+  |  |  | ○|● |  |  |
+  +--+--+--+--+--+--+
+  |  |○ |● |  |  |  |
+C |  | ○| ●|  |  |  |
+  |  |○ |● |  |  |  |
+  +--+--+--+--+--+--+
+
+si indica C2I, gana:
+
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|● |  |
+A |  |  |  |○ | ●|  |
+  |  |  |  | ○|● |  |
+  +--+--+--+--+--+--+
+  |  |  | ○|● |  |  |
+B |  |  |○ | ●|  |  |
+  |  |  | ○|● |  |  |
+  +--+--+--+--+--+--+
+  |  | ○|● |  |  |  |
+C |  |○ | ●|  |  |  |
+  |  | ○|● |  |  |  |
+  +--+--+--+--+--+--+
+
+
+y se destaca la línea:
+
+Línea ganadora destacada:
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  |OO|OO|  |
+A |  |  |  |OO|OO|  |
+  |  |  |  |OO|OO|  |
+  +--+--+--+--+--+--+
+  |  |  |OO|OO|  |  |
+B |  |  |OO|OO|  |  |
+  |  |  |OO|OO|  |  |
+  +--+--+--+--+--+--+
+  |  |OO|OO|  |  |  |
+C |  |OO|OO|  |  |  |
+  |  |OO|OO|  |  |  |
+  +--+--+--+--+--+--+
+
+
+EJECUCION
+
+¿Comenzar nueva partida (N) o continuar partida (C)?
+N
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+A |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A4C
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|  |  |
+A |  |  |  |○ |  |  |
+  |  |  |  | ○|  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A5D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|● |  |
+A |  |  |  |○ | ●|  |
+  |  |  |  | ○|● |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B3C
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|● |  |
+A |  |  |  |○ | ●|  |
+  |  |  |  | ○|● |  |
+  +--+--+--+--+--+--+
+  |  |  | ○|  |  |  |
+B |  |  |○ |  |  |  |
+  |  |  | ○|  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B4D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|● |  |
+A |  |  |  |○ | ●|  |
+  |  |  |  | ○|● |  |
+  +--+--+--+--+--+--+
+  |  |  | ○|● |  |  |
+B |  |  |○ | ●|  |  |
+  |  |  | ○|● |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C2D
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|● |  |
+A |  |  |  |○ | ●|  |
+  |  |  |  | ○|● |  |
+  +--+--+--+--+--+--+
+  |  |  | ○|● |  |  |
+B |  |  |○ | ●|  |  |
+  |  |  | ○|● |  |  |
+  +--+--+--+--+--+--+
+  |  |○ |  |  |  |  |
+C |  | ○|  |  |  |  |
+  |  |○ |  |  |  |  |
+  +--+--+--+--+--+--+
+
+
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C3D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|● |  |
+A |  |  |  |○ | ●|  |
+  |  |  |  | ○|● |  |
+  +--+--+--+--+--+--+
+  |  |  | ○|● |  |  |
+B |  |  |○ | ●|  |  |
+  |  |  | ○|● |  |  |
+  +--+--+--+--+--+--+
+  |  |○ |● |  |  |  |
+C |  | ○| ●|  |  |  |
+  |  |○ |● |  |  |  |
+  +--+--+--+--+--+--+
+
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C2I
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|● |  |
+A |  |  |  |○ | ●|  |
+  |  |  |  | ○|● |  |
+  +--+--+--+--+--+--+
+  |  |  | ○|● |  |  |
+B |  |  |○ | ●|  |  |
+  |  |  | ○|● |  |  |
+  +--+--+--+--+--+--+
+  |  | ○|● |  |  |  |
+C |  |○ | ●|  |  |  |
+  |  | ○|● |  |  |  |
+  +--+--+--+--+--+--+
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  | ○|● |  |
+A |  |  |  |○ | ●|  |
+  |  |  |  | ○|● |  |
+  +--+--+--+--+--+--+
+  |  |  | ○|● |  |  |
+B |  |  |○ | ●|  |  |
+  |  |  | ○|● |  |  |
+  +--+--+--+--+--+--+
+  |  | ○|● |  |  |  |
+C |  |○ | ●|  |  |  |
+  |  | ○|● |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A4] = BC (Color: B, Orientación: C)
+  [A5] = ND (Color: N, Orientación: D)
+  [B3] = BC (Color: B, Orientación: C)
+  [B4] = ND (Color: N, Orientación: D)
+  [C2] = BC (Color: B, Orientación: C)
+  [C3] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+. . . C D .
+. . C D . .
+. C D . . .
+================================
+
+=== CONTANDO LETRAS ===
+Buscando letras O...
+  Encontrada O horizontal: [0,3]-[0,4]
+  Encontrada O horizontal: [1,2]-[1,3]
+  Encontrada O horizontal: [2,1]-[2,2]
+  Encontrada O vertical: [A4=BC] + [B4=ND] = O
+  Encontrada O vertical: [B3=BC] + [C3=ND] = O
+Letras O encontradas: 5
+  O[A4-A5]
+  O[B3-B4]
+  O[C2-C3]
+  O[A4-B4]
+  O[B3-C3]
+Buscando letras X...
+Letras X encontradas: 0
+✅ GANA BLANCO - 3 letras O formadas
+=== INFORMACIÓN LÍNEA GANADORA ===
+Celdas ganadoras: 6
+  1: [A4] = BC
+  2: [A5] = ND
+  3: [B3] = BC
+  4: [B4] = ND
+  5: [C2] = BC
+  6: [C3] = ND
+================================
+
+✅ ¡Ganó el jugador Blanco (O)!
+¡Ganador: Blanco!
+Línea ganadora destacada:
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  |OO|OO|  |
+A |  |  |  |OO|OO|  |
+  |  |  |  |OO|OO|  |
+  +--+--+--+--+--+--+
+  |  |  |OO|OO|  |  |
+B |  |  |OO|OO|  |  |
+  |  |  |OO|OO|  |  |
+  +--+--+--+--+--+--+
+  |  |OO|OO|  |  |  |
+C |  |OO|OO|  |  |  |
+  |  |OO|OO|  |  |  |
+  +--+--+--+--+--+--+
+BUILD SUCCESSFUL (total time: 42 seconds)
+
+************************
+ejemplo 2: abreviatura que voy a utilizar 
+color Blanco: B,color Negro: N, orientación D : D, orientación C : C
+primera imagen:
+En este tablero,es el turno del jugador Negro (que debe formar "X", sin importar los colores que la integren), si indica A3I, invierte su ficha.
+A1: B D
+A2: N D
+A3: N D
+A4: N D
+A6: B D
+B1: B C
+B2: B D
+B3: N C
+B4: N D
+C1: B C
+C2: N D
+C3: B C
+C4: N D
+C6: B D
+
+tablero:
+
+   1   2   3   4   5   6
+  +---+---+---+---+---+---+
+A | BD| ND| ND| ND|    | BD|
+B | BC| BD| NC| ND|    |   |
+C | BC| ND| BC| ND|    | BD|
+  +---+---+---+---+---+---+
+
+segunda imagen:
+y se formaan 3 letras "O" en vertical, otorgandole  triunfo l jugador Blanco (que tiene por objetivo 3 "O" alineadas).
+A1: B D
+A2: N D
+A3: N C
+A4: N D
+A6: B D
+B1: B C
+B2: B D
+B3: N C
+B4: N D
+C1: B C
+C2: N D
+C3: B C
+C4: N D
+C6: B D
+
+
+tablero:
+   1   2   3   4   5   6
+  +---+---+---+---+---+---+
+A | BD| ND| NC| ND|    | BD|
+B | BC| BD| NC| ND|    |   |
+C | BC| ND| BC| ND|    | BD|
+  +---+---+---+---+---+---+
+
+
+tercera imagen:
+para destacar la alineacion ganadora se indican con "O"
+
+A1: B D
+A2: N D
+A3: OO
+A4: OO
+A6: B D
+B1: B C
+B2: B D
+B3: OO
+B4: OO
+C1: B C
+C2: N D
+C3: OO
+C4: OO
+C6: B D
+
+tablero:
+
+   1   2   3   4   5   6
+  +---+---+---+---+---+---+
+A | BD| ND| OO| OO|    | BD|
+B | BC| BD| OO| OO|    |   |
+C | BC| ND| OO| OO|    | BD|
+  +---+---+---+---+---+---+
+
+
+movimientos en orden para ejecutar:
+ Secuencia :
+
+A1D (Blanco)
+A2D (Negro)
+B1C (Blanco)
+A3D (Negro)
+C1C (Blanco)
+A4D (Negro)
+B2D (Blanco)
+B3C (Negro)
+A6D (Blanco)
+B4D (Negro)
+C3C (Blanco)
+C2D (Negro)
+C6D (Blanco)
+C4D (Negro) ← Aquí termina la secuencia normal
+[Jugada del Blanco - cualquier movimiento válido]
+A3I (Negro) ← Ahora sí puede jugar el Negro
+Opción práctica: Para probar el ejemplo 2, se puede:
+ejecutar los primeros 14 movimientos para llegar al estado deseado
+en el turno del Blanco (movimiento 15), jugar cualquier movimiento que no afecte el patrón, por ejemplo: B5C
+Luego en el turno del Negro, jugar A3I para completar las 3 letras "O"
+Secuencia final:
+1-14. (Los mismos movimientos anteriores)
+15. B5C (Blanco) ← Movimiento adicional
+16. A3I (Negro) ← JUGADA GANADORA
+
+
+osea:
+movimientos en orden para ejecutar:
+ Secuencia :
+
+A1D (Blanco)
+A2D (Negro)
+B1C (Blanco)
+A3D (Negro)
+C1C (Blanco)
+A4D (Negro)
+B2D (Blanco)
+B3C (Negro)
+A6D (Blanco)
+B4D (Negro)
+C3C (Blanco)
+C2D (Negro)
+C6D (Blanco)
+C4D (Negro) 
+15. B5C (Blanco) ← Movimiento adicional
+16. A3I (Negro) ← JUGADA GANADORA
+
+---
+
+Tablero ANTES del movimiento ganador (A3I)
+Estado después del movimiento 14 (C4D - Negro):
+
+   1   2   3   4   5   6
+  +---+---+---+---+---+---+
+A | BD| ND| ND| ND|   | BD|
+B | BC| BD| NC| ND|   |   |
+C | BC| ND| BC| ND|   | BD|
+  +---+---+---+---+---+---+
+Después del movimiento 15 (B5C - Blanco):
+
+   1   2   3   4   5   6
+  +---+---+---+---+---+---+
+A | BD| ND| ND| ND|   | BD|
+B | BC| BD| NC| ND| BC|   |
+C | BC| ND| BC| ND|   | BD|
+  +---+---+---+---+---+---+
+Tablero DESPUÉS del movimiento ganador (A3I - Negro)
+Estado después de A3I:
+
+   1   2   3   4   5   6
+  +---+---+---+---+---+---+
+A | BD| ND| NC| ND|   | BD|
+B | BC| BD| NC| ND| BC|   |
+C | BC| ND| BC| ND|   | BD|
+  +---+---+---+---+---+---+
+Tablero con LÍNEA GANADORA RESALTADA
+Se destacan las 6 celdas que forman las 3 letras "O":
+
+   1   2   3   4   5   6
+  +---+---+---+---+---+---+
+A | BD| ND| OO| OO|   | BD|
+B | BC| BD| OO| OO| BC|   |
+C | BC| ND| OO| OO|   | BD|
+  +---+---+---+---+---+---+
+
+
+
+Explicación de las letras "O" formadas:
+Letra 1 - Fila A (A3-A4):
+A3: N C (Negro con orientación C)
+A4: N D (Negro con orientación D)
+C + D = Letra "O" ✓
+Letra 2 - Fila B (B3-B4):
+B3: N C (Negro con orientación C)
+B4: N D (Negro con orientación D)
+C + D = Letra "O" ✓
+Letra 3 - Fila C (C3-C4):
+C3: B C (Blanco con orientación C)
+C4: N D (Negro con orientación D)
+C + D = Letra "O" ✓
+¿Por qué gana el BLANCO?
+Aunque el Negro hizo el movimiento A3I, las 3 letras "O" benefician al Blanco, porque:
+El Blanco tiene como objetivo formar letras "O"
+El Negro tiene como objetivo formar letras "X"
+Gana el jugador que logra 3 letras de SU TIPO alineadas
+
+Resumen visual:
+ANTES: Se tenían 2 letras "O" (B3-B4 y C3-C4)
+DESPUÉS de A3I: Se forma la 3ra letra "O" (A3-A4)
+RESULTADO: 3 letras "O" verticales → ¡Gana el Blanco!
+
+**********************
+EJEMPLO 3:
+En este tablero, con turno del blanco:
+
+A1: B C
+A2: N D
+A3: B C
+A4: N D
+A5: B D
+A6: N C
+B1: B C
+B2: B C  
+B3: N D
+B4: B C 
+B5: N C
+B6: N D 
+C1: N C 
+C2:
+C3: B D
+C4: B C
+C5:
+C6:
+
+
+juega blanco en c2D y gana:
+
+A1: B C
+A2: N D
+A3: B C
+A4: N D
+A5: B D
+A6: N C
+B1: B C
+B2: B C
+B3: N D
+B4: B C
+B5: N C
+B6: N D
+C1: N C
+C2: B D
+C3: B D
+C4: B C
+C5:
+C6:
+
+
+
+mostrándose la alineación
+ganadora:
+
+A1: B C
+A2: N D
+A3: OO
+A4: OO
+A5: B D
+A6: N C
+B1: B C
+B2: OO
+B3: OO
+B4: B C
+B5: N C
+B6: N D
+C1: OO
+C2: OO
+C3: B D
+C4: B C
+C5:
+C6:
+
+movimientos en orden:
+
+Veamos los datos que tenemos:
+Objetivo
+Recrear exactamente el tablero final del ejemplo 3, donde el jugador blanco gana al colocar en C2D, y que el orden de las jugadas sea lógicamente válido.
+Análisis visual (resumen del estado final)
+En la última jugada (C2D), el blanco completa una alineación que atraviesa desde C1 hasta A3 aproximadamente (una diagonal hacia arriba-izquierda).
+Las letras D / C indican la dirección de las fichas (D: diagonal, C: columna).
+
+Blanco: A1C
+Negro: A2D
+Blanco: A3C
+Negro: A4D
+Blanco: A5D
+Negro: A6C
+Blanco: B1C
+Negro: B3D
+Blanco: B2C
+Negro: B5C
+Blanco: B4C
+Negro: B6D
+C3D — Blanco
+C1C — Negro ← aquí se coloca C1 como negra (NC), como dijiste
+C4C — Blanco
+C6D — Negro
+C2D — Blanco (jugada ganadora)
+
+
+
+
+
+osea
+A1C A2D A3C A4D A5D A6C B1C B3D B2C B5C B4C B6D C3D C1C C4C C6D C2D
+
+EJECUCION
+
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+A |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  No hay piezas en el tablero
+Resumen de orientaciones por celda:
+. . . . . .
+. . . . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A1C
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|  |  |  |  |  |
+A |○ |  |  |  |  |  |
+  | ○|  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+Resumen de orientaciones por celda:
+C . . . . .
+. . . . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A2D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● |  |  |  |  |
+A |○ | ●|  |  |  |  |
+  | ○|● |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C D . . . .
+. . . . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A3C
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|  |  |  |
+A |○ | ●|○ |  |  |  |
+  | ○|● | ○|  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+Resumen de orientaciones por celda:
+C D C . . .
+. . . . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A4D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |  |  |
+A |○ | ●|○ | ●|  |  |
+  | ○|● | ○|● |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C D C D . .
+. . . . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A5D
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ |  |
+A |○ | ●|○ | ●| ○|  |
+  | ○|● | ○|● |○ |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+Resumen de orientaciones por celda:
+C D C D D .
+. . . . . .
+. . . . . .
+================================
+
+
+==================================================
+🎮 DETECCIÓN DE GANADOR - INICIANDO
+==================================================
+🎯 BUSCANDO GANADOR O...
+🔍 Buscando 3 letras O horizontales...
+🔍 Buscando 3 letras O verticales...
+🎯 BUSCANDO GANADOR X...
+🔍 Buscando 3 letras X horizontales...
+🔍 Buscando 3 letras X verticales...
+
+==================================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A6C
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+Resumen de orientaciones por celda:
+C D C D D C
+. . . . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B1C
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○|  |  |  |  |  |
+B |○ |  |  |  |  |  |
+  | ○|  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+Resumen de orientaciones por celda:
+C D C D D C
+C . . . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B3D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○|  |● |  |  |  |
+B |○ |  | ●|  |  |  |
+  | ○|  |● |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C D C D D C
+C . D . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B2C
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○| ○|● |  |  |  |
+B |○ |○ | ●|  |  |  |
+  | ○| ○|● |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B2] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C D C D D C
+C C D . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B5C
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○| ○|● |  | ●|  |
+B |○ |○ | ●|  |● |  |
+  | ○| ○|● |  | ●|  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B2] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+  [B5] = NC (Color: N, Orientación: C)
+Resumen de orientaciones por celda:
+C D C D D C
+C C D . C .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B4C
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○| ○|● | ○| ●|  |
+B |○ |○ | ●|○ |● |  |
+  | ○| ○|● | ○| ●|  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B2] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [B5] = NC (Color: N, Orientación: C)
+Resumen de orientaciones por celda:
+C D C D D C
+C C D C C .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B6D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○| ○|● | ○| ●|● |
+B |○ |○ | ●|○ |● | ●|
+  | ○| ○|● | ○| ●|● |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B2] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [B5] = NC (Color: N, Orientación: C)
+  [B6] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C D C D D C
+C C D C C D
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C3D
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○| ○|● | ○| ●|● |
+B |○ |○ | ●|○ |● | ●|
+  | ○| ○|● | ○| ●|● |
+  +--+--+--+--+--+--+
+  |  |  |○ |  |  |  |
+C |  |  | ○|  |  |  |
+  |  |  |○ |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B2] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [B5] = NC (Color: N, Orientación: C)
+  [B6] = ND (Color: N, Orientación: D)
+  [C3] = BD (Color: B, Orientación: D)
+Resumen de orientaciones por celda:
+C D C D D C
+C C D C C D
+. . D . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C1C
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○| ○|● | ○| ●|● |
+B |○ |○ | ●|○ |● | ●|
+  | ○| ○|● | ○| ●|● |
+  +--+--+--+--+--+--+
+  | ●|  |○ |  |  |  |
+C |● |  | ○|  |  |  |
+  | ●|  |○ |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B2] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [B5] = NC (Color: N, Orientación: C)
+  [B6] = ND (Color: N, Orientación: D)
+  [C1] = NC (Color: N, Orientación: C)
+  [C3] = BD (Color: B, Orientación: D)
+Resumen de orientaciones por celda:
+C D C D D C
+C C D C C D
+C . D . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C4C
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○| ○|● | ○| ●|● |
+B |○ |○ | ●|○ |● | ●|
+  | ○| ○|● | ○| ●|● |
+  +--+--+--+--+--+--+
+  | ●|  |○ | ○|  |  |
+C |● |  | ○|○ |  |  |
+  | ●|  |○ | ○|  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B2] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [B5] = NC (Color: N, Orientación: C)
+  [B6] = ND (Color: N, Orientación: D)
+  [C1] = NC (Color: N, Orientación: C)
+  [C3] = BD (Color: B, Orientación: D)
+  [C4] = BC (Color: B, Orientación: C)
+Resumen de orientaciones por celda:
+C D C D D C
+C C D C C D
+C . D C . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C6D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○| ○|● | ○| ●|● |
+B |○ |○ | ●|○ |● | ●|
+  | ○| ○|● | ○| ●|● |
+  +--+--+--+--+--+--+
+  | ●|  |○ | ○|  |● |
+C |● |  | ○|○ |  | ●|
+  | ●|  |○ | ○|  |● |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B2] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [B5] = NC (Color: N, Orientación: C)
+  [B6] = ND (Color: N, Orientación: D)
+  [C1] = NC (Color: N, Orientación: C)
+  [C3] = BD (Color: B, Orientación: D)
+  [C4] = BC (Color: B, Orientación: C)
+  [C6] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C D C D D C
+C C D C C D
+C . D C . D
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C2D
+
+Turno del jugador Negro
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● | ○|● |○ | ●|
+A |○ | ●|○ | ●| ○|● |
+  | ○|● | ○|● |○ | ●|
+  +--+--+--+--+--+--+
+  | ○| ○|● | ○| ●|● |
+B |○ |○ | ●|○ |● | ●|
+  | ○| ○|● | ○| ●|● |
+  +--+--+--+--+--+--+
+  | ●|○ |○ | ○|  |● |
+C |● | ○| ○|○ |  | ●|
+  | ●|○ |○ | ○|  |● |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [A4] = ND (Color: N, Orientación: D)
+  [A5] = BD (Color: B, Orientación: D)
+  [A6] = NC (Color: N, Orientación: C)
+  [B1] = BC (Color: B, Orientación: C)
+  [B2] = BC (Color: B, Orientación: C)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [B5] = NC (Color: N, Orientación: C)
+  [B6] = ND (Color: N, Orientación: D)
+  [C1] = NC (Color: N, Orientación: C)
+  [C2] = BD (Color: B, Orientación: D)
+  [C3] = BD (Color: B, Orientación: D)
+  [C4] = BC (Color: B, Orientación: C)
+  [C6] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C D C D D C
+C C D C C D
+C D D C . D
+================================
+
+
+==================================================
+🎮 DETECCIÓN DE GANADOR - INICIANDO
+==================================================
+🎯 BUSCANDO GANADOR O...
+🔍 Buscando 3 letras O horizontales...
+🔍 Buscando 3 letras O verticales...
+🎯 BUSCANDO GANADOR X...
+🔍 Buscando 3 letras X horizontales...
+🔍 Buscando 3 letras X verticales...
+
+==================================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: true
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+✅ GANA BLANCO - 3 letras O alineadas
+=== INFORMACIÓN LÍNEA GANADORA ===
+Celdas ganadoras: 6
+  1: [A3] = BC
+  2: [A4] = ND
+  3: [B2] = BC
+  4: [B3] = ND
+  5: [C1] = NC
+  6: [C2] = BD
+================================
+
+✅ ¡Ganó el jugador Blanco (O)!
+¡Ganador: Blanco (letras O)!
+Línea ganadora destacada:
+   1  2  3  4  5  6
+  +--+--+--+--+--+--+
+  | ○|● |OO|OO|○ | ●|
+A |○ | ●|OO|OO| ○|● |
+  | ○|● |OO|OO|○ | ●|
+  +--+--+--+--+--+--+
+  | ○|OO|OO| ○| ●|● |
+B |○ |OO|OO|○ |● | ●|
+  | ○|OO|OO| ○| ●|● |
+  +--+--+--+--+--+--+
+  |OO|OO|○ | ○|  |● |
+C |OO|OO| ○|○ |  | ●|
+  |OO|OO|○ | ○|  |● |
+  +--+--+--+--+--+--+
+BUILD SUCCESSFUL (total time: 1 minute 50 seconds)
+
+
+********************************
+EJEMPLO 4:
+el jugador negro debe formar las "X".
+En este tablero, siendo el turno del
+negro:
+
+A1: B C
+A2: N C
+A3: B C
+A4:
+A5:
+A6:
+B1: N C
+B2: B D
+B3: N D
+B4: B C
+B5:
+B6:
+C1: N C
+C2: B D
+C3:
+C4: B D
+C5: N C
+C6:
+
+
+
+
+si el jugador negro indica A2I, hay 2 alineaciones:
+una diagonal de “X” y una vertical
+de “O”:
+
+
+
+A1: B C
+A2: N D
+A3: B C
+A4:
+A5:
+A6:
+B1: N C
+B2: B D
+B3: N D
+B4: B C
+B5:
+B6:
+C1: N C
+C2: B D
+C3:
+C4: B D
+C5: N C
+C6:
+
+
+dado que se formó simultáneamente,
+pero era el turno del jugador negro (que
+debe formar “X”), se considera ganador
+“X”.
+
+
+A1: B C
+A2: XX
+A3: XX
+A4:
+A5:
+A6:
+B1: N C
+B2: B D
+B3: XX
+B4: XX
+B5:
+B6:
+C1: N C
+C2: B D
+C3:
+C4: XX
+C5: XX
+C6:
+
+regla: Si ambas letras (O y X) se forman simultáneamente, gana el jugador que acaba de jugar, es decir,el que tenía el turno actual.
+Esto tiene prioridad sobre cualquier otra regla.
+
+
+
+Turno del jugador Blanco
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+A |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+
+Turno del jugador Blanco
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+A |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  No hay piezas en el tablero
+Resumen de orientaciones por celda:
+. . . . . .
+. . . . . .
+. . . . . .
+================================
+
+
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A1C
+
+Turno del jugador Negro
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○|  |  |  |  |  |
+A |○ |  |  |  |  |  |
+  | ○|  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+Resumen de orientaciones por celda:
+C . . . . .
+. . . . . .
+. . . . . .
+================================
+
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A2C
+
+Turno del jugador Blanco
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●|  |  |  |  |
+A |○ |● |  |  |  |  |
+  | ○| ●|  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+Resumen de orientaciones por celda:
+C C . . . .
+. . . . . .
+. . . . . .
+================================
+
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A3C
+
+Turno del jugador Negro
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+B |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+Resumen de orientaciones por celda:
+C C C . . .
+. . . . . .
+. . . . . .
+================================
+
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B1C
+
+Turno del jugador Blanco
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|  |  |  |  |  |
+B |● |  |  |  |  |  |
+  | ●|  |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+Resumen de orientaciones por celda:
+C C C . . .
+C . . . . .
+. . . . . .
+================================
+
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B2D
+
+Turno del jugador Negro
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |  |  |  |  |
+B |● | ○|  |  |  |  |
+  | ●|○ |  |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+  [B2] = BD (Color: B, Orientación: D)
+Resumen de orientaciones por celda:
+C C C . . .
+C D . . . .
+. . . . . .
+================================
+
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B3D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |● |  |  |  |
+B |● | ○| ●|  |  |  |
+  | ●|○ |● |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+  [B2] = BD (Color: B, Orientación: D)
+  [B3] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C C C . . .
+C D D . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+
+
+Turno del jugador Blanco
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |● |  |  |  |
+B |● | ○| ●|  |  |  |
+  | ●|○ |● |  |  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+  [B2] = BD (Color: B, Orientación: D)
+  [B3] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C C C . . .
+C D D . . .
+. . . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+B4C
+
+Turno del jugador Negro
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |● | ○|  |  |
+B |● | ○| ●|○ |  |  |
+  | ●|○ |● | ○|  |  |
+  +--+--+--+--+--+--+
+  |  |  |  |  |  |  |
+C |  |  |  |  |  |  |
+  |  |  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+  [B2] = BD (Color: B, Orientación: D)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+Resumen de orientaciones por celda:
+C C C . . .
+C D D C . .
+. . . . . .
+================================
+
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C1C
+
+Turno del jugador Blanco
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |● | ○|  |  |
+B |● | ○| ●|○ |  |  |
+  | ●|○ |● | ○|  |  |
+  +--+--+--+--+--+--+
+  | ●|  |  |  |  |  |
+C |● |  |  |  |  |  |
+  | ●|  |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+  [B2] = BD (Color: B, Orientación: D)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [C1] = NC (Color: N, Orientación: C)
+Resumen de orientaciones por celda:
+C C C . . .
+C D D C . .
+C . . . . .
+================================
+
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C2D
+
+Turno del jugador Negro
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |● | ○|  |  |
+B |● | ○| ●|○ |  |  |
+  | ●|○ |● | ○|  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |  |  |  |  |
+C |● | ○|  |  |  |  |
+  | ●|○ |  |  |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+  [B2] = BD (Color: B, Orientación: D)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [C1] = NC (Color: N, Orientación: C)
+  [C2] = BD (Color: B, Orientación: D)
+Resumen de orientaciones por celda:
+C C C . . .
+C D D C . .
+C D . . . .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C4D
+
+Turno del jugador Blanco
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |● | ○|  |  |
+B |● | ○| ●|○ |  |  |
+  | ●|○ |● | ○|  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |  |● |  |  |
+C |● | ○|  | ●|  |  |
+  | ●|○ |  |● |  |  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+  [B2] = BD (Color: B, Orientación: D)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [C1] = NC (Color: N, Orientación: C)
+  [C2] = BD (Color: B, Orientación: D)
+  [C4] = ND (Color: N, Orientación: D)
+Resumen de orientaciones por celda:
+C C C . . .
+C D D C . .
+C D . D . .
+================================
+
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Blanco (O)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+C5C
+
+Turno del jugador Negro
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○| ●| ○|  |  |  |
+A |○ |● |○ |  |  |  |
+  | ○| ●| ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |● | ○|  |  |
+B |● | ○| ●|○ |  |  |
+  | ●|○ |● | ○|  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |  |● | ○|  |
+C |● | ○|  | ●|○ |  |
+  | ●|○ |  |● | ○|  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = NC (Color: N, Orientación: C)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+  [B2] = BD (Color: B, Orientación: D)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [C1] = NC (Color: N, Orientación: C)
+  [C2] = BD (Color: B, Orientación: D)
+  [C4] = ND (Color: N, Orientación: D)
+  [C5] = BC (Color: B, Orientación: C)
+Resumen de orientaciones por celda:
+C C C . . .
+C D D C . .
+C D . D C .
+================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: false
+Línea X encontrada: false
+Turno actual: Negro (X)
+==================================================
+❌ NO hay ganador - no se encontraron 3 letras alineadas
+Ingrese jugada (ej: A1C, B2I) o comando (HELP para ver todos):
+A2I
+
+Turno del jugador Blanco
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○|● | ○|  |  |  |
+A |○ | ●|○ |  |  |  |
+  | ○|● | ○|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |● | ○|  |  |
+B |● | ○| ●|○ |  |  |
+  | ●|○ |● | ○|  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |  |● | ○|  |
+C |● | ○|  | ●|○ |  |
+  | ●|○ |  |● | ○|  |
+  +--+--+--+--+--+--+
+
+=== DEBUG ESTADO DEL TABLERO ===
+Posiciones con piezas:
+  [A1] = BC (Color: B, Orientación: C)
+  [A2] = ND (Color: N, Orientación: D)
+  [A3] = BC (Color: B, Orientación: C)
+  [B1] = NC (Color: N, Orientación: C)
+  [B2] = BD (Color: B, Orientación: D)
+  [B3] = ND (Color: N, Orientación: D)
+  [B4] = BC (Color: B, Orientación: C)
+  [C1] = NC (Color: N, Orientación: C)
+  [C2] = BD (Color: B, Orientación: D)
+  [C4] = ND (Color: N, Orientación: D)
+  [C5] = BC (Color: B, Orientación: C)
+Resumen de orientaciones por celda:
+C D C . . .
+C D D C . .
+C D . D C .
+================================
+
+
+==================================================
+📊 RESULTADOS FINALES:
+Línea O encontrada: true
+Línea X encontrada: true
+Turno actual: Blanco (O)
+==================================================
+⚡ CONFLICTO DETECTADO: Ambas letras ganan simultáneamente
+  Jugador que realizó la jugada: Negro (X)
+✅ DECISIÓN: GANA NEGRO - Jugador que hizo la jugada (objetivo: X)
+
+=== INFORMACIÓN LÍNEA GANADORA ===
+Celdas ganadoras: 6
+  1: [A2] = ND
+  2: [A3] = BC
+  3: [B3] = ND
+  4: [B4] = BC
+  5: [C4] = ND
+  6: [C5] = BC
+================================
+
+✅ ¡Ganó el jugador Negro (X)!
+¡Ganador: Negro (letras X)!
+=== INFORMACIÓN LÍNEA GANADORA ===
+Celdas ganadoras: 6
+  1: [A2] = ND
+  2: [A3] = BC
+  3: [B3] = ND
+  4: [B4] = BC
+  5: [C4] = ND
+  6: [C5] = BC
+================================
+
+✅ ¡Ganó el jugador Negro (X)!
+¡Ganador: Negro (letras X)!
+Línea ganadora destacada:
+   1  2  3  4  5  6 
+  +--+--+--+--+--+--+
+  | ○|XX|XX|  |  |  |
+A |○ |XX|XX|  |  |  |
+  | ○|XX|XX|  |  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |XX|XX|  |  |
+B |● | ○|XX|XX|  |  |
+  | ●|○ |XX|XX|  |  |
+  +--+--+--+--+--+--+
+  | ●|○ |  |XX|XX|  |
+C |● | ○|  |XX|XX|  |
+  | ●|○ |  |XX|XX|  |
+  +--+--+--+--+--+--+
+
+
+
+en caso de conflicto (ambas líneas O y X formadas simultáneamente)
+ ahora se decide el ganador por el jugador que realizó la jugada (es decir, el anterior al turnoActual que te llega).
+
+//autor: Natalia Peña
